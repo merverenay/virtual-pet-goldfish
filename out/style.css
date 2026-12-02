@@ -1,0 +1,21 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: #f1f3f4;
+}
+
+#main-div {
+	display: flex;
+	justify-content: center;
+	padding: 16px 0;
+}
+
+/* Keep the canvas at its real size: the frameworks use mouse offsets in canvas
+   pixels, so scaling it with CSS would make clicks land in the wrong place. */
+#fish-canvas {
+	display: block;
+	user-select: none;
+}

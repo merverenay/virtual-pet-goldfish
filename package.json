@@ -1,0 +1,19 @@
+{
+  "name": "goldfish-tank",
+  "version": "1.0.0",
+  "description": "SSUI P4 final project: a virtual goldfish (Tamagotchi-style) built on my P2 layout and P3 FSM interactor frameworks",
+  "main": "server.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
